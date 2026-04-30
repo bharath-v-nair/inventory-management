@@ -41,3 +41,12 @@ yarn-error.log*
 next-env.d.ts
 
 /app/generated/prisma
+
+# database
+*.db
+*.db-journal
+
+# ai and notes
+InventoryManagement.md
+AGENTS.md
+CLAUDE.md
